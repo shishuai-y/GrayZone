@@ -1,0 +1,1 @@
+{"id":"V000000000001","target":"M0123456789abcdefabcd:12","api":"android.location.Location.getLatitude()D","evidence":"Method M0123456789abcdefabcd\n▶ 000012 invoke-virtual v1, Landroid/location/Location;->getLatitude()D\n000018 move-result-wide v2\n000020 return-wide v2"}

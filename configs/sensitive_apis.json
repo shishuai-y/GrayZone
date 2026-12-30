@@ -1,0 +1,239 @@
+{
+  "rules": [
+    {
+      "category": "sms",
+      "class": "android.telephony.SmsManager",
+      "method_prefix": ""
+    },
+    {
+      "category": "sms",
+      "class": "android.telephony.SmsMessage",
+      "method_prefix": "createFromPdu"
+    },
+    {
+      "category": "sms",
+      "class": "android.provider.Telephony.Sms",
+      "method_prefix": ""
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getDeviceId"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getImei"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getMeid"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getSubscriberId"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getLine1Number"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getSimSerialNumber"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getSimOperator"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getNetworkOperator"
+    },
+    {
+      "category": "telephony_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "listen"
+    },
+    {
+      "category": "call_log",
+      "class": "android.provider.CallLog",
+      "method_prefix": ""
+    },
+    {
+      "category": "contacts",
+      "class": "android.provider.ContactsContract",
+      "method_prefix": ""
+    },
+    {
+      "category": "location",
+      "class": "android.location.LocationManager",
+      "method_prefix": "getLastKnownLocation"
+    },
+    {
+      "category": "location",
+      "class": "android.location.LocationManager",
+      "method_prefix": "requestLocationUpdates"
+    },
+    {
+      "category": "location",
+      "class": "android.location.LocationManager",
+      "method_prefix": "addProximityAlert"
+    },
+    {
+      "category": "location",
+      "class": "android.location.Location",
+      "method_prefix": "getLatitude"
+    },
+    {
+      "category": "location",
+      "class": "android.location.Location",
+      "method_prefix": "getLongitude"
+    },
+    {
+      "category": "camera",
+      "class": "android.hardware.Camera",
+      "method_prefix": "open"
+    },
+    {
+      "category": "camera",
+      "class": "android.hardware.Camera",
+      "method_prefix": "takePicture"
+    },
+    {
+      "category": "camera",
+      "class": "android.hardware.camera2",
+      "method_prefix": ""
+    },
+    {
+      "category": "audio",
+      "class": "android.media.MediaRecorder",
+      "method_prefix": "setAudioSource"
+    },
+    {
+      "category": "audio",
+      "class": "android.media.AudioRecord",
+      "method_prefix": ""
+    },
+    {
+      "category": "crypto",
+      "class": "javax.crypto.Cipher",
+      "method_prefix": ""
+    },
+    {
+      "category": "crypto",
+      "class": "javax.crypto.Mac",
+      "method_prefix": ""
+    },
+    {
+      "category": "crypto",
+      "class": "java.security.MessageDigest",
+      "method_prefix": "getInstance"
+    },
+    {
+      "category": "crypto",
+      "class": "android.util.Base64",
+      "method_prefix": "encode"
+    },
+    {
+      "category": "crypto",
+      "class": "android.util.Base64",
+      "method_prefix": "decode"
+    },
+    {
+      "category": "dynamic_load",
+      "class": "dalvik.system.DexClassLoader",
+      "method_prefix": ""
+    },
+    {
+      "category": "dynamic_load",
+      "class": "dalvik.system.PathClassLoader",
+      "method_prefix": ""
+    },
+    {
+      "category": "dynamic_load",
+      "class": "dalvik.system.BaseDexClassLoader",
+      "method_prefix": ""
+    },
+    {
+      "category": "dynamic_load",
+      "class": "java.lang.Class",
+      "method_prefix": "forName"
+    },
+    {
+      "category": "dynamic_load",
+      "class": "java.lang.reflect.Method",
+      "method_prefix": "invoke"
+    },
+    {
+      "category": "exec",
+      "class": "java.lang.Runtime",
+      "method_prefix": "exec"
+    },
+    {
+      "category": "exec",
+      "class": "java.lang.ProcessBuilder",
+      "method_prefix": "start"
+    },
+    {
+      "category": "device_id",
+      "class": "android.os.Build",
+      "method_prefix": "getSerial"
+    },
+    {
+      "category": "device_id",
+      "class": "android.telephony.TelephonyManager",
+      "method_prefix": "getNeighboringCellInfo"
+    },
+    {
+      "category": "app_inventory",
+      "class": "android.content.pm.PackageManager",
+      "method_prefix": "getInstalledPackages"
+    },
+    {
+      "category": "app_inventory",
+      "class": "android.content.pm.PackageManager",
+      "method_prefix": "getInstalledApplications"
+    },
+    {
+      "category": "app_inventory",
+      "class": "android.content.pm.PackageManager",
+      "method_prefix": "queryIntentActivities"
+    },
+    {
+      "category": "app_inventory",
+      "class": "android.app.ActivityManager",
+      "method_prefix": "getRunningAppProcesses"
+    },
+    {
+      "category": "accessibility",
+      "class": "android.accessibilityservice.AccessibilityService",
+      "method_prefix": "performGlobalAction"
+    },
+    {
+      "category": "accessibility",
+      "class": "android.view.accessibility.AccessibilityNodeInfo",
+      "method_prefix": "performAction"
+    },
+    {
+      "category": "clipboard",
+      "class": "android.content.ClipboardManager",
+      "method_prefix": "getPrimaryClip"
+    },
+    {
+      "category": "clipboard",
+      "class": "android.content.ClipboardManager",
+      "method_prefix": "getText"
+    },
+    {
+      "category": "notification_listen",
+      "class": "android.service.notification.NotificationListenerService",
+      "method_prefix": ""
+    }
+  ]
+}

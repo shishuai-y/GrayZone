@@ -1,0 +1,5 @@
+subset,method,n,exact,both_gray,base_gray,other_gray
+development236,first,236,195,27,38,31
+development236,hybrid,236,222,31,38,33
+development236,propagated,236,194,25,38,31
+large_ge1000,propagated,210,175,25,34,31

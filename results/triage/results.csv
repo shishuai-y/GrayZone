@@ -1,0 +1,5 @@
+ref,split,fraction,method,apps,sample,positive,k,expected
+consensus,grouped,0.2,structure,53,214,30,45,15.0
+consensus,grouped,0.2,assisted,53,214,30,45,25.0
+consensus,time,0.2,structure,7,23,3,5,1.0
+consensus,time,0.2,assisted,7,23,3,5,3.0

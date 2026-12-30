@@ -1,0 +1,7 @@
+panel,arm,n,gray_match,both_gray,base_gray,other_gray,positive_agreement,other_unknown
+play52,rich,312,312,29,29,29,1.0,71
+play52,repeat,312,296,24,29,35,0.75,65
+play52,paraphrase,312,294,19,29,27,0.678571,72
+play52,masked_rich,312,293,22,29,34,0.698413,70
+play20,rich,120,120,10,10,10,1.0,36
+play20,method,120,111,1,10,1,0.181818,64
